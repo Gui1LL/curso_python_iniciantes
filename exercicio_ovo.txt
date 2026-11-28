@@ -1,0 +1,13 @@
+Algoritmo: Fritar um ovo
+
+1. Vá até o armário.
+2. Pegue a frigideira, a escumadeira, um prato e o sal.
+3. Vá até a geladeira.
+4. Pegue a manteiga e o ovo.
+5. Coloque a frigideira na boca do fogão e acenda em fogo médio.
+6. Coloque 1 colher de chá de manteiga na frigideira e espere derreter.
+7. Quebre o ovo dentro da frigideira.
+8. Coloque uma pitada de sal sobre o ovo.
+9. Espere até a clara ficar totalmente branca.
+10. Retire o ovo com a escumadeira e coloque no prato.
+11. Apague o fogo.
