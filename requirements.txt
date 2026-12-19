@@ -1,0 +1,3 @@
+pandas # manipula os dados
+openpyxl # lê e formata arquivos .xlsx
+XlsxWriter # cria relatórios com gráficos
